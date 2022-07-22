@@ -27,3 +27,29 @@
         });
 
 ```
+
+* sign in
+
+```
+
+
+        lgProgress.setVisibility(View.VISIBLE);
+        firebaseAuth.signInWithEmailAndPassword(email, password).addOnCompleteListener(new OnCompleteListener<AuthResult>() {
+            @Override
+            public void onComplete(@NonNull Task<AuthResult> task) {
+                lgProgress.setVisibility(View.INVISIBLE);
+                if (task.isSuccessful())
+                {
+                    Toast.makeText(MainActivity.this, "login", Toast.LENGTH_SHORT).show();
+                }
+                else
+                {
+                    Toast.makeText(MainActivity.this, "" + task.getException().getMessage(), Toast.LENGTH_SHORT).show();
+                }
+            }
+        });
+
+```
+
+
+
