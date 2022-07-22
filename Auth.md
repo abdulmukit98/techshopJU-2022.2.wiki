@@ -19,12 +19,6 @@
                 {
                     Toast.makeText(CreateAccount.this, "Registered", Toast.LENGTH_SHORT).show();
                 }
-
-                else if(task.getException() instanceof FirebaseAuthUserCollisionException)
-                {
-                    Toast.makeText(CreateAccount.this, "Already registered", Toast.LENGTH_SHORT).show();
-                }
-
                 else
                 {
                     Toast.makeText(CreateAccount.this, "Failed", Toast.LENGTH_SHORT).show();
