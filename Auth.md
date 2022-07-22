@@ -33,7 +33,6 @@
 ```
 
 
-        lgProgress.setVisibility(View.VISIBLE);
         firebaseAuth.signInWithEmailAndPassword(email, password).addOnCompleteListener(new OnCompleteListener<AuthResult>() {
             @Override
             public void onComplete(@NonNull Task<AuthResult> task) {
