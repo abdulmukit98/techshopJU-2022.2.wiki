@@ -51,4 +51,12 @@
 ```
 
 
+* Sign Out
+
+```
+
+    FirebaseAuth.getInstance().signOut();
+    finish();
+
+```
 
