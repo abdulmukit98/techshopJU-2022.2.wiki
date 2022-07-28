@@ -13,7 +13,10 @@ List view in linear layout
 
 
 ```
+
+![image](https://user-images.githubusercontent.com/56398175/181400725-63f78892-007a-49f2-b618-56225a9fa0ff.png)
 <br><br>
+
 
 ### sample layout resource file
 
@@ -44,6 +47,7 @@ List view in linear layout
 
 
 ```
+![image](https://user-images.githubusercontent.com/56398175/181400633-5be862d8-6f2d-47bc-9176-586f6d9137c2.png)
 
 <br><br>
 
