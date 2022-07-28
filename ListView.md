@@ -22,26 +22,27 @@ List view in linear layout
 
 ```
 
+
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:padding="15dp"
     android:orientation="vertical"
-    >
+    android:padding="15dp">
 
     <TextView
+        android:id="@+id/sampleName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Name: Abdul Mukit"
-        android:textSize="25dp"
-        />
+        android:textSize="25dp" />
+
     <TextView
+        android:id="@+id/sampleAge"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:textSize="20dp"
         android:text="Age: 25y"
-        />
+        android:textSize="20dp" />
 
 </LinearLayout>
 
