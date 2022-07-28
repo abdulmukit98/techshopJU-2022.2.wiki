@@ -52,3 +52,43 @@ List view in linear layout
 
 <br><br>
 
+
+
+### custom adapter
+
+```
+
+public class CustomAdapter extends ArrayAdapter<Student> {
+
+    private Activity context;
+    private List<Student> studentList;
+
+    public CustomAdapter(Activity context, List<Student> studentList) {
+        super(context, R.layout.list_sample, studentList);
+        this.context = context;
+        this.studentList = studentList;
+    }
+
+
+    @NonNull
+    @Override
+    public View getView(int position, @Nullable View convertView, @NonNull ViewGroup parent) {
+
+        LayoutInflater layoutInflater = context.getLayoutInflater();
+        View view = layoutInflater.inflate(R.layout.list_sample, null, true);
+        
+        Student student = studentList.get(position);
+        TextView view1 = view.findViewById(R.id.sampleName);
+        TextView view2 = view.findViewById(R.id.sampleAge);
+
+        return view;
+
+    }
+
+
+}
+
+
+```
+
+<br><br>
