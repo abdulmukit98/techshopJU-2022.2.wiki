@@ -58,6 +58,7 @@ List view in linear layout
 
 ```
 
+
 public class CustomAdapter extends ArrayAdapter<Student> {
 
     private Activity context;
