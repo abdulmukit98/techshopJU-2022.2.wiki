@@ -14,8 +14,7 @@ Data  entry
         
 ```
 
-<br><br>
-* Retrive Data
+### Retrive Data
 
 ```
 
