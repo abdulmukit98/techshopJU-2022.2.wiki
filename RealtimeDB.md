@@ -8,14 +8,19 @@ Data  entry
         String key = databaseReference.push().getKey();
         Student student = new Student(name, age);
         databaseReference.child(key).setValue(student);
+
+.addOnSuccessListener
+.addOnFailureListener
         
 ```
 
+<br><br>
 * Retrive Data
 
 ```
 
-        databaseReference = FirebaseDatabase.getInstance().getReference("product");
+  
+      databaseReference = FirebaseDatabase.getInstance().getReference("product");
         databaseReference.addValueEventListener(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
